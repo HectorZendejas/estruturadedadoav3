@@ -1,0 +1,10 @@
+Java é uma linguagem de programação orientada a objetos.
+A linguagem Java foi criada por James Gosling na Sun Microsystems.
+Programação em Java é muito utilizada no mercado de trabalho.
+Estruturas de dados são fundamentais para programação em Java.
+Árvores binárias e tabelas hash são estruturas importantes.
+Uma árvore binária organiza dados de forma hierárquica.
+A tabela hash usa função de dispersão para indexação.
+Listas encadeadas permitem inserção dinâmica de elementos.
+Java suporta programação orientada a objetos e funcional.
+A linguagem Java possui garbage collector automático.
